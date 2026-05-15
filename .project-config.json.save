@@ -1,0 +1,17 @@
+ps://forge.manus.ai",
+    "JWT_SECRET": "hiVRFurf9DufrmHBroHSvA",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Mamutebags",
+    "OWNER_OPEN_ID": "HQTbwTyGks5rUbnfZobZgW",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "037743f0-df73-423d-a9b4-be253be90f57",
+    "VITE_APP_ID": "9ugLTph5dW2XdQHtLY2e35",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "Óticas Ravíni",
+    "VITE_FRONTEND_FORGE_API_KEY": "dFE4QQyvNBb3x9V79fEJoz",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
